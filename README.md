@@ -26,7 +26,7 @@ Total: **47,853** lines of code across **401** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.8 / 10**
+Overall score: **5.6 / 10**
 
 Lowest-scoring checks:
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.6.0` (2026-11-25)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 6,191 · **Forks**: 427 · **Open issues**: 2,991 · **Contributors**: 195
+- **Stars**: 6,193 · **Forks**: 427 · **Open issues**: 2,991 · **Contributors**: 195
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 883 · **Open PRs**: 8 · **Closed issues**: 2560 · **Open issues**: 431 · **Commits**: 12089
+- **Releases**: 23 · **Merged PRs**: 885 · **Open PRs**: 8 · **Closed issues**: 2560 · **Open issues**: 431 · **Commits**: 12091
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 18 | 5 | 3 | 5 | 21 |
-| last60d | 2026-10-01 | 1 | 29 | 6 | 4 | 6 | 33 |
-| 90d | 2026-09-01 | 1 | 37 | 6 | 9 | 7 | 46 |
-| last180d | 2026-06-03 | 2 | 77 | 7 | 26 | 13 | 90 |
-| 360d | 2025-12-05 | 2 | 138 | 8 | 42 | 22 | 157 |
-| last720d | 2024-12-10 | 6 | 274 | 8 | 112 | 55 | 293 |
+| 30d | 2026-11-01 | 1 | 20 | 5 | 3 | 5 | 23 |
+| last60d | 2026-10-02 | 1 | 31 | 6 | 4 | 6 | 35 |
+| 90d | 2026-09-02 | 1 | 39 | 6 | 9 | 7 | 48 |
+| last180d | 2026-06-04 | 2 | 79 | 7 | 23 | 13 | 92 |
+| 360d | 2025-12-06 | 2 | 140 | 8 | 40 | 22 | 159 |
+| last720d | 2024-12-11 | 6 | 276 | 8 | 112 | 55 | 294 |
 
 ## Release assets
 
@@ -73,7 +73,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **192** distros on [repology.org](https://repology.org/project/taskwarrior). **17** are ✅ on the latest upstream release, **129** are ⚠️ on an older version.
+Reported by **185** distros on [repology.org](https://repology.org/project/taskwarrior). **18** are ✅ on the latest upstream release, **121** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -82,7 +82,7 @@ Reported by **192** distros on [repology.org](https://repology.org/project/taskw
 | Debian 13 | `2.6.2` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
 | Arch | `3.6.0` | ✅ latest |
-| Homebrew | `3.6.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Fedora rawhide | `3.4.2` | ⚠️ outdated |
 | Nix unstable | `2.6.2` | 🪦 legacy |
 | Void | `3.5.0` | ⚠️ outdated |
@@ -98,4 +98,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T05:46:42Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T13:50:13Z._
