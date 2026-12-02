@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,193 · **Forks**: 427 · **Open issues**: 2,991 · **Contributors**: 195
+- **Stars**: 6,195 · **Forks**: 428 · **Open issues**: 2,991 · **Contributors**: 195
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 20 | 5 | 3 | 5 | 23 |
-| last60d | 2026-10-02 | 1 | 31 | 6 | 4 | 6 | 35 |
-| 90d | 2026-09-02 | 1 | 39 | 6 | 9 | 7 | 48 |
-| last180d | 2026-06-04 | 2 | 79 | 7 | 23 | 13 | 92 |
-| 360d | 2025-12-06 | 2 | 140 | 8 | 40 | 22 | 159 |
-| last720d | 2024-12-11 | 6 | 276 | 8 | 112 | 55 | 294 |
+| 30d | 2026-11-02 | 1 | 18 | 5 | 3 | 5 | 23 |
+| last60d | 2026-10-03 | 1 | 31 | 6 | 4 | 6 | 35 |
+| 90d | 2026-09-03 | 1 | 39 | 6 | 9 | 7 | 48 |
+| last180d | 2026-06-05 | 2 | 79 | 7 | 23 | 12 | 92 |
+| 360d | 2025-12-07 | 2 | 139 | 8 | 40 | 22 | 159 |
+| last720d | 2024-12-12 | 6 | 276 | 8 | 112 | 55 | 294 |
 
 ## Release assets
 
@@ -73,7 +73,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **185** distros on [repology.org](https://repology.org/project/taskwarrior). **18** are ✅ on the latest upstream release, **121** are ⚠️ on an older version.
+Reported by **187** distros on [repology.org](https://repology.org/project/taskwarrior). **18** are ✅ on the latest upstream release, **123** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -82,11 +82,11 @@ Reported by **185** distros on [repology.org](https://repology.org/project/taskw
 | Debian 13 | `2.6.2` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
 | Arch | `3.6.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `3.6.0` | ✅ latest |
 | Fedora rawhide | `3.4.2` | ⚠️ outdated |
 | Nix unstable | `2.6.2` | 🪦 legacy |
 | Void | `3.5.0` | ⚠️ outdated |
-| Alpine edge | `2.6.2` | 🪦 legacy |
+| Alpine edge | `3.6.0` | ✅ latest |
 | openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## Improve this data
@@ -98,4 +98,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T13:50:13Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T19:46:58Z._

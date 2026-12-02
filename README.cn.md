@@ -48,7 +48,7 @@ x install taskwarrior
 
 ## 流行度
 
-- **Star**: 6,193 · **Fork**: 427 · **开放 issue**: 2,991 · **贡献者**: 195
+- **Star**: 6,195 · **Fork**: 428 · **开放 issue**: 2,991 · **贡献者**: 195
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install taskwarrior
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 20 | 5 | 3 | 5 | 23 |
-| last60d | 2026-10-02 | 1 | 31 | 6 | 4 | 6 | 35 |
-| 90d | 2026-09-02 | 1 | 39 | 6 | 9 | 7 | 48 |
-| last180d | 2026-06-04 | 2 | 79 | 7 | 23 | 13 | 92 |
-| 360d | 2025-12-06 | 2 | 140 | 8 | 40 | 22 | 159 |
-| last720d | 2024-12-11 | 6 | 276 | 8 | 112 | 55 | 294 |
+| 30d | 2026-11-02 | 1 | 18 | 5 | 3 | 5 | 23 |
+| last60d | 2026-10-03 | 1 | 31 | 6 | 4 | 6 | 35 |
+| 90d | 2026-09-03 | 1 | 39 | 6 | 9 | 7 | 48 |
+| last180d | 2026-06-05 | 2 | 79 | 7 | 23 | 12 | 92 |
+| 360d | 2025-12-07 | 2 | 139 | 8 | 40 | 22 | 159 |
+| last720d | 2024-12-12 | 6 | 276 | 8 | 112 | 55 | 294 |
 
 ## Release 资产
 
@@ -73,7 +73,7 @@ x install taskwarrior
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/taskwarrior) 上共有 **185** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**121** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/taskwarrior) 上共有 **187** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**123** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -82,11 +82,11 @@ x install taskwarrior
 | Debian 13 | `2.6.2` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
 | Arch | `3.6.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `3.6.0` | ✅ latest |
 | Fedora rawhide | `3.4.2` | ⚠️ outdated |
 | Nix unstable | `2.6.2` | 🪦 legacy |
 | Void | `3.5.0` | ⚠️ outdated |
-| Alpine edge | `2.6.2` | 🪦 legacy |
+| Alpine edge | `3.6.0` | ✅ latest |
 | openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## 改进这些数据
@@ -98,4 +98,4 @@ taskwarrior 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T13:50:18Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T19:46:59Z._
