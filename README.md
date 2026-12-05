@@ -14,12 +14,12 @@ x install taskwarrior
 
 ## Code insight
 
-Total: **47,971** lines of code across **402** files in the top 5 languages.
+Total: **47,979** lines of code across **402** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 24,283 | 7,988 | 5,386 | 145 |
-| Python | 14,535 | 4,404 | 4,546 | 140 |
+| Cpp | 24,282 | 7,989 | 5,386 | 145 |
+| Python | 14,544 | 4,404 | 4,549 | 140 |
 | Autoconf | 3,288 | 34 | 910 | 7 |
 | CHeader | 2,227 | 2,906 | 734 | 108 |
 | Rust | 1,527 | 51 | 278 | 2 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.6.0` (2026-11-25)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 1
 
 ## Popularity
@@ -52,24 +52,42 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 887 · **Open PRs**: 6 · **Closed issues**: 2561 · **Open issues**: 430 · **Commits**: 12094
+- **Releases**: 23 · **Merged PRs**: 888 · **Open PRs**: 5 · **Closed issues**: 2561 · **Open issues**: 430 · **Commits**: 12095
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 20 | 4 | 3 | 5 | 28 |
-| last60d | 2026-10-05 | 1 | 33 | 5 | 4 | 6 | 40 |
-| 90d | 2026-09-05 | 1 | 41 | 5 | 8 | 7 | 53 |
-| last180d | 2026-06-07 | 2 | 80 | 5 | 22 | 12 | 97 |
-| 360d | 2025-12-09 | 2 | 139 | 6 | 40 | 21 | 164 |
-| last720d | 2024-12-14 | 6 | 278 | 6 | 112 | 55 | 297 |
+| 30d | 2026-11-05 | 1 | 21 | 3 | 3 | 5 | 30 |
+| last60d | 2026-10-06 | 1 | 34 | 4 | 4 | 6 | 42 |
+| 90d | 2026-09-06 | 1 | 42 | 4 | 8 | 7 | 55 |
+| last180d | 2026-06-08 | 2 | 81 | 4 | 22 | 12 | 99 |
+| 360d | 2025-12-10 | 2 | 140 | 5 | 40 | 20 | 166 |
+| last720d | 2024-12-15 | 6 | 277 | 5 | 112 | 55 | 298 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [task-3.6.0.tar.gz](https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v3.6.0/task-3.6.0.tar.gz) | 959.2 KiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **188** distros on [repology.org](https://repology.org/project/taskwarrior). **19** are ✅ on the latest upstream release, **122** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.5.0` | ⚠️ outdated |
+| Debian 14 | `3.5.0` | ⚠️ outdated |
+| Debian 13 | `2.6.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
+| Arch | `3.6.0` | ✅ latest |
+| Homebrew | `3.6.0` | ✅ latest |
+| Fedora rawhide | `3.4.2` | ⚠️ outdated |
+| Nix unstable | `2.6.2` | 🪦 legacy |
+| Void | `3.5.0` | ⚠️ outdated |
+| Alpine edge | `3.6.0` | ✅ latest |
+| openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -80,4 +98,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T12:34:36Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T05:43:06Z._
