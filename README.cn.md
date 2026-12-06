@@ -48,7 +48,7 @@ x install taskwarrior
 
 ## 流行度
 
-- **Star**: 6,197 · **Fork**: 428 · **开放 issue**: 2,991 · **贡献者**: 197
+- **Star**: 6,200 · **Fork**: 428 · **开放 issue**: 2,991 · **贡献者**: 197
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install taskwarrior
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 21 | 3 | 3 | 5 | 30 |
-| last60d | 2026-10-06 | 1 | 34 | 4 | 4 | 6 | 42 |
-| 90d | 2026-09-06 | 1 | 42 | 4 | 8 | 7 | 55 |
-| last180d | 2026-06-08 | 2 | 81 | 4 | 22 | 12 | 99 |
-| 360d | 2025-12-10 | 2 | 140 | 5 | 40 | 20 | 166 |
-| last720d | 2024-12-15 | 6 | 277 | 5 | 112 | 55 | 298 |
+| 30d | 2026-11-06 | 1 | 21 | 3 | 3 | 5 | 25 |
+| last60d | 2026-10-07 | 1 | 33 | 4 | 4 | 6 | 38 |
+| 90d | 2026-09-07 | 1 | 42 | 4 | 8 | 7 | 50 |
+| last180d | 2026-06-09 | 2 | 81 | 4 | 22 | 12 | 97 |
+| 360d | 2025-12-11 | 2 | 140 | 5 | 40 | 20 | 162 |
+| last720d | 2024-12-16 | 6 | 276 | 5 | 112 | 55 | 298 |
 
 ## Release 资产
 
@@ -73,7 +73,7 @@ x install taskwarrior
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/taskwarrior) 上共有 **188** 个发行版报告此项目。**19** 个 ✅ 已是最新上游版本，**122** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/taskwarrior) 上共有 **198** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**122** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -86,7 +86,7 @@ x install taskwarrior
 | Fedora rawhide | `3.4.2` | ⚠️ outdated |
 | Nix unstable | `2.6.2` | 🪦 legacy |
 | Void | `3.5.0` | ⚠️ outdated |
-| Alpine edge | `3.6.0` | ✅ latest |
+| Alpine edge | `2.6.2` | 🪦 legacy |
 | openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## 改进这些数据
@@ -98,4 +98,4 @@ taskwarrior 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T05:43:06Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T05:26:44Z._

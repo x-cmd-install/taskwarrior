@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,197 · **Forks**: 428 · **Open issues**: 2,991 · **Contributors**: 197
+- **Stars**: 6,200 · **Forks**: 428 · **Open issues**: 2,991 · **Contributors**: 197
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 21 | 3 | 3 | 5 | 30 |
-| last60d | 2026-10-06 | 1 | 34 | 4 | 4 | 6 | 42 |
-| 90d | 2026-09-06 | 1 | 42 | 4 | 8 | 7 | 55 |
-| last180d | 2026-06-08 | 2 | 81 | 4 | 22 | 12 | 99 |
-| 360d | 2025-12-10 | 2 | 140 | 5 | 40 | 20 | 166 |
-| last720d | 2024-12-15 | 6 | 277 | 5 | 112 | 55 | 298 |
+| 30d | 2026-11-06 | 1 | 21 | 3 | 3 | 5 | 25 |
+| last60d | 2026-10-07 | 1 | 33 | 4 | 4 | 6 | 38 |
+| 90d | 2026-09-07 | 1 | 42 | 4 | 8 | 7 | 50 |
+| last180d | 2026-06-09 | 2 | 81 | 4 | 22 | 12 | 97 |
+| 360d | 2025-12-11 | 2 | 140 | 5 | 40 | 20 | 162 |
+| last720d | 2024-12-16 | 6 | 276 | 5 | 112 | 55 | 298 |
 
 ## Release assets
 
@@ -73,7 +73,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **188** distros on [repology.org](https://repology.org/project/taskwarrior). **19** are ✅ on the latest upstream release, **122** are ⚠️ on an older version.
+Reported by **198** distros on [repology.org](https://repology.org/project/taskwarrior). **24** are ✅ on the latest upstream release, **122** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -86,7 +86,7 @@ Reported by **188** distros on [repology.org](https://repology.org/project/taskw
 | Fedora rawhide | `3.4.2` | ⚠️ outdated |
 | Nix unstable | `2.6.2` | 🪦 legacy |
 | Void | `3.5.0` | ⚠️ outdated |
-| Alpine edge | `3.6.0` | ✅ latest |
+| Alpine edge | `2.6.2` | 🪦 legacy |
 | openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## Improve this data
@@ -98,4 +98,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T05:43:06Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T05:26:43Z._
