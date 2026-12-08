@@ -48,28 +48,46 @@ x install taskwarrior
 
 ## 流行度
 
-- **Star**: 6,202 · **Fork**: 428 · **开放 issue**: 2,991 · **贡献者**: 197
+- **Star**: 6,203 · **Fork**: 429 · **开放 issue**: 2,992 · **贡献者**: 197
 
 ## 累计统计
 
-- **发布数**: 23 · **已合并 PR**: 888 · **开放 PR**: 5 · **已关闭 issue**: 2561 · **开放 issue**: 430 · **提交数**: 12095
+- **发布数**: 23 · **已合并 PR**: 888 · **开放 PR**: 5 · **已关闭 issue**: 2614 · **开放 issue**: 378 · **提交数**: 12095
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 21 | 3 | 3 | 4 | 25 |
-| last60d | 2026-10-08 | 1 | 32 | 4 | 4 | 6 | 38 |
-| 90d | 2026-09-08 | 1 | 41 | 4 | 7 | 7 | 50 |
-| last180d | 2026-06-10 | 2 | 81 | 4 | 22 | 12 | 97 |
-| 360d | 2025-12-12 | 2 | 140 | 5 | 40 | 20 | 162 |
-| last720d | 2024-12-17 | 6 | 275 | 5 | 111 | 54 | 297 |
+| 30d | 2026-11-08 | 1 | 21 | 3 | 3 | 5 | 25 |
+| last60d | 2026-10-09 | 1 | 32 | 4 | 4 | 7 | 38 |
+| 90d | 2026-09-09 | 1 | 40 | 4 | 7 | 8 | 50 |
+| last180d | 2026-06-11 | 2 | 81 | 4 | 22 | 13 | 97 |
+| 360d | 2025-12-13 | 2 | 140 | 5 | 41 | 20 | 162 |
+| last720d | 2024-12-18 | 6 | 275 | 5 | 118 | 48 | 295 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [task-3.6.0.tar.gz](https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v3.6.0/task-3.6.0.tar.gz) | 959.2 KiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/taskwarrior) 上共有 **198** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**122** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.5.0` | ⚠️ outdated |
+| Debian 14 | `3.5.0` | ⚠️ outdated |
+| Debian 13 | `2.6.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
+| Arch | `3.6.0` | ✅ latest |
+| Homebrew | `3.6.0` | ✅ latest |
+| Fedora rawhide | `3.4.2` | ⚠️ outdated |
+| Nix unstable | `2.6.2` | 🪦 legacy |
+| Void | `3.5.0` | ⚠️ outdated |
+| Alpine edge | `3.6.0` | ✅ latest |
+| openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -80,4 +98,4 @@ taskwarrior 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T05:49:42Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T09:29:54Z._
