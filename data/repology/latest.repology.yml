@@ -1,3 +1,14 @@
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: task
+  binname: task
+  visiblename: task
+  version: 3.6.0
+  origversion: 3.6.0-1
+  status: newest
+  summary: A command-line todo list manager
+  licenses:
+    - spdx:MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: task
@@ -63,22 +74,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: task
-  binnames:
-    - task
-  visiblename: task
-  version: 2.5.1
-  origversion: 2.5.1-3
-  status: outdated
-  summary: A command-line to do list manager
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - MIT
-  categories:
-    - Office
 - repo: alpine_3_19
   subrepo: community
   srcname: task
@@ -300,6 +295,19 @@
     - miyopan@e.email
   licenses:
     - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task3
+  binname: task3-fish-completion
+  visiblename: task3-fish-completion
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Fish completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
 - repo: alpine_3_21
   subrepo: community
   srcname: task3
@@ -352,19 +360,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task
-  binname: task-doc
-  visiblename: task-doc
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: command-line to-do list manager (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
 - repo: alpine_3_22
   subrepo: community
   srcname: task
@@ -439,6 +434,19 @@
   origversion: 3.4.1-r0
   status: outdated
   summary: Bash completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task3
+  binname: task3-zsh-completion
+  visiblename: task3-zsh-completion
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Zsh completions for task3
   maintainers:
     - miyopan@e.email
   licenses:
@@ -495,19 +503,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task
-  binname: task-fish-completion
-  visiblename: task-fish-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Fish completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: task
@@ -582,409 +577,6 @@
   origversion: 3.4.2-r0
   status: outdated
   summary: Bash completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: task3
-  binname: task3-doc
-  visiblename: task3-doc
-  version: 3.4.2
-  origversion: 3.4.2-r0
-  status: outdated
-  summary: Command-line to-do list manager (documentation)
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: task3
-  binname: task3-fish-completion
-  visiblename: task3-fish-completion
-  version: 3.4.2
-  origversion: 3.4.2-r0
-  status: outdated
-  summary: Fish completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: task3
-  binname: task3-zsh-completion
-  visiblename: task3-zsh-completion
-  version: 3.4.2
-  origversion: 3.4.2-r0
-  status: outdated
-  summary: Zsh completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task
-  binname: task
-  visiblename: task
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: command-line to-do list manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task
-  binname: task-zsh-completion
-  visiblename: task-zsh-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Zsh completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task
-  binname: task-bash-completion
-  visiblename: task-bash-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Bash completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task
-  binname: task-doc
-  visiblename: task-doc
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: command-line to-do list manager (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task
-  binname: task-fish-completion
-  visiblename: task-fish-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Fish completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task
-  binname: task-zsh-completion
-  visiblename: task-zsh-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Zsh completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task3
-  binname: task3
-  visiblename: task3
-  version: 3.4.2
-  origversion: 3.4.2-r1
-  status: outdated
-  summary: Command-line to-do list manager
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task3
-  binname: task3-bash-completion
-  visiblename: task3-bash-completion
-  version: 3.4.2
-  origversion: 3.4.2-r1
-  status: outdated
-  summary: Bash completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task3
-  binname: task3-doc
-  visiblename: task3-doc
-  version: 3.4.2
-  origversion: 3.4.2-r1
-  status: outdated
-  summary: Command-line to-do list manager (documentation)
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task3
-  binname: task3-fish-completion
-  visiblename: task3-fish-completion
-  version: 3.4.2
-  origversion: 3.4.2-r1
-  status: outdated
-  summary: Fish completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: task3
-  binname: task3-zsh-completion
-  visiblename: task3-zsh-completion
-  version: 3.4.2
-  origversion: 3.4.2-r1
-  status: outdated
-  summary: Zsh completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task
-  binname: task
-  visiblename: task
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: command-line to-do list manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task3
-  binname: task3
-  visiblename: task3
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Command-line to-do list manager
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task
-  binname: task-bash-completion
-  visiblename: task-bash-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Bash completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task
-  binname: task-doc
-  visiblename: task-doc
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: command-line to-do list manager (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task
-  binname: task-fish-completion
-  visiblename: task-fish-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Fish completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task
-  binname: task-zsh-completion
-  visiblename: task-zsh-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Zsh completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task3
-  binname: task3
-  visiblename: task3
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Command-line to-do list manager
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task3
-  binname: task3-bash-completion
-  visiblename: task3-bash-completion
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Bash completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task3
-  binname: task3-doc
-  visiblename: task3-doc
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Command-line to-do list manager (documentation)
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task3
-  binname: task3-fish-completion
-  visiblename: task3-fish-completion
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Fish completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: task3
-  binname: task3-zsh-completion
-  visiblename: task3-zsh-completion
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Zsh completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task
-  binname: task
-  visiblename: task
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: command-line to-do list manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task
-  binname: task-bash-completion
-  visiblename: task-bash-completion
-  version: 2.6.2
-  origversion: 2.6.2-r2
-  status: legacy
-  summary: Bash completions for task
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task3
-  binname: task3-bash-completion
-  visiblename: task3-bash-completion
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Bash completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task3
-  binname: task3-doc
-  visiblename: task3-doc
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Command-line to-do list manager (documentation)
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task3
-  binname: task3-fish-completion
-  visiblename: task3-fish-completion
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Fish completions for task3
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: task3
-  binname: task3-zsh-completion
-  visiblename: task3-zsh-completion
-  version: 3.6.0
-  origversion: 3.6.0-r0
-  status: newest
-  summary: Zsh completions for task3
   maintainers:
     - miyopan@e.email
   licenses:
@@ -1007,6 +599,136 @@
     - GPLv2+
   categories:
     - Office
+- repo: alpine_3_23
+  subrepo: community
+  srcname: task3
+  binname: task3-doc
+  visiblename: task3-doc
+  version: 3.4.2
+  origversion: 3.4.2-r0
+  status: outdated
+  summary: Command-line to-do list manager (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: task3
+  binname: task3-fish-completion
+  visiblename: task3-fish-completion
+  version: 3.4.2
+  origversion: 3.4.2-r0
+  status: outdated
+  summary: Fish completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: task3
+  binname: task3-zsh-completion
+  visiblename: task3-zsh-completion
+  version: 3.4.2
+  origversion: 3.4.2-r0
+  status: outdated
+  summary: Zsh completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task
+  binname: task
+  visiblename: task
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: command-line to-do list manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task
+  binname: task-bash-completion
+  visiblename: task-bash-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Bash completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task
+  binname: task-doc
+  visiblename: task-doc
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: command-line to-do list manager (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task
+  binname: task-fish-completion
+  visiblename: task-fish-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Fish completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task
+  binname: task-zsh-completion
+  visiblename: task-zsh-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Zsh completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task3
+  binname: task3
+  visiblename: task3
+  version: 3.4.2
+  origversion: 3.4.2-r1
+  status: outdated
+  summary: Command-line to-do list manager
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task3
+  binname: task3-bash-completion
+  visiblename: task3-bash-completion
+  version: 3.4.2
+  origversion: 3.4.2-r1
+  status: outdated
+  summary: Bash completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: task
   binnames:
@@ -1025,6 +747,136 @@
     - GPLv2+
   categories:
     - Office
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task3
+  binname: task3-doc
+  visiblename: task3-doc
+  version: 3.4.2
+  origversion: 3.4.2-r1
+  status: outdated
+  summary: Command-line to-do list manager (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task3
+  binname: task3-fish-completion
+  visiblename: task3-fish-completion
+  version: 3.4.2
+  origversion: 3.4.2-r1
+  status: outdated
+  summary: Fish completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: task3
+  binname: task3-zsh-completion
+  visiblename: task3-zsh-completion
+  version: 3.4.2
+  origversion: 3.4.2-r1
+  status: outdated
+  summary: Zsh completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task
+  binname: task
+  visiblename: task
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: command-line to-do list manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task
+  binname: task-bash-completion
+  visiblename: task-bash-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Bash completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task
+  binname: task-doc
+  visiblename: task-doc
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: command-line to-do list manager (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task
+  binname: task-fish-completion
+  visiblename: task-fish-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Fish completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task
+  binname: task-zsh-completion
+  visiblename: task-zsh-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Zsh completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task3
+  binname: task3
+  visiblename: task3
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Command-line to-do list manager
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task3
+  binname: task3-bash-completion
+  visiblename: task3-bash-completion
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Bash completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
 - repo: aosc
   srcname: app-productivity/taskwarrior
   binname: taskwarrior
@@ -1037,6 +889,149 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task3
+  binname: task3-doc
+  visiblename: task3-doc
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Command-line to-do list manager (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task3
+  binname: task3-fish-completion
+  visiblename: task3-fish-completion
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Fish completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: task3
+  binname: task3-zsh-completion
+  visiblename: task3-zsh-completion
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Zsh completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task
+  binname: task
+  visiblename: task
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: command-line to-do list manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task
+  binname: task-bash-completion
+  visiblename: task-bash-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Bash completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task
+  binname: task-doc
+  visiblename: task-doc
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: command-line to-do list manager (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task
+  binname: task-fish-completion
+  visiblename: task-fish-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Fish completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task
+  binname: task-zsh-completion
+  visiblename: task-zsh-completion
+  version: 2.6.2
+  origversion: 2.6.2-r2
+  status: legacy
+  summary: Zsh completions for task
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task3
+  binname: task3
+  visiblename: task3
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Command-line to-do list manager
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task3
+  binname: task3-bash-completion
+  visiblename: task3-bash-completion
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Bash completions for task3
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: task3
+  binname: task3-doc
+  visiblename: task3-doc
+  version: 3.6.0
+  origversion: 3.6.0-r0
+  status: newest
+  summary: Command-line to-do list manager (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: task
@@ -1339,22 +1334,6 @@
   categories:
     - app-misc
 - repo: fedora_40
-  subrepo: updates
-  srcname: task2
-  binnames:
-    - task2
-    - task2-debuginfo
-    - task2-debugsource
-  visiblename: task2
-  version: 2.6.2
-  origversion: 2.6.2-2.fc40
-  status: outdated
-  summary: Taskwarrior - a command-line TODO list manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: task
   binnames:
@@ -1364,6 +1343,22 @@
   visiblename: task
   version: 2.6.2
   origversion: 2.6.2-6.fc40
+  status: outdated
+  summary: Taskwarrior - a command-line TODO list manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: updates
+  srcname: task2
+  binnames:
+    - task2
+    - task2-debuginfo
+    - task2-debugsource
+  visiblename: task2
+  version: 2.6.2
+  origversion: 2.6.2-2.fc40
   status: outdated
   summary: Taskwarrior - a command-line TODO list manager
   licenses:
@@ -1440,19 +1435,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: liguros_develop
-  srcname: app-misc/task
-  visiblename: app-misc/task
-  version: 2.6.2
-  origversion: 2.6.2-r1
-  status: legacy
-  summary: Taskwarrior is a command-line todo list manager
-  maintainers:
-    - fallback-mnt-liguros@repology
-  licenses:
-    - MIT
-  categories:
-    - app-misc
 - repo: fedora_42
   subrepo: updates
   srcname: task
@@ -1537,6 +1519,18 @@
     - MIT
   categories:
     - Unspecified
+- repo: nix_stable_24_05
+  srcname: taskwarrior
+  visiblename: taskwarrior
+  version: 2.6.2
+  origversion: null
+  status: legacy
+  summary: Highly flexible command-line tool to manage TODO lists
+  maintainers:
+    - marco-oweber@gmx.de
+    - oxalicc@pm.me
+  licenses:
+    - MIT
 - repo: fedora_45
   subrepo: release
   srcname: task
@@ -1565,33 +1559,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: nix_stable_25_11
-  srcname: taskwarrior3
-  visiblename: taskwarrior
-  version: 3.4.2
-  origversion: null
-  status: outdated
-  summary: Highly flexible command-line tool to manage TODO lists
-  maintainers:
-    - marco-oweber@gmx.de
-    - oxalicc@pm.me
-    - mlaradji@pm.me
-    - me@doronbehar.com
-    - adrian@sadlocha.eu
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: taskwarrior2
-  visiblename: taskwarrior
-  version: 2.6.2
-  origversion: null
-  status: legacy
-  summary: Highly flexible command-line tool to manage TODO lists
-  maintainers:
-    - marco-oweber@gmx.de
-    - oxalicc@pm.me
-  licenses:
-    - MIT
 - repo: fedora_rawhide
   subrepo: development
   srcname: task
@@ -1711,18 +1678,19 @@
     - MIT
   categories:
     - app-misc
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: taskwarrior
-  visiblename: taskwarrior
+- repo: liguros_develop
+  srcname: app-misc/task
+  visiblename: app-misc/task
   version: 2.6.2
-  origversion: 2.6.2-bp156.2.10
-  status: outdated
-  summary: Command-line todo list manager
+  origversion: 2.6.2-r1
+  status: legacy
+  summary: Taskwarrior is a command-line todo list manager
+  maintainers:
+    - fallback-mnt-liguros@repology
   licenses:
     - MIT
   categories:
-    - Productivity/Office/Organizers
+    - app-misc
 - repo: liguros_develop
   srcname: app-misc/task
   visiblename: app-misc/task
@@ -1818,29 +1786,6 @@
   summary: Taskwarrior, a command-line todo list manager
   licenses:
     - MIT
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: task
-  binname: task
-  visiblename: task
-  version: 3.6.0
-  origversion: 3.6.0-1
-  status: newest
-  summary: A command-line todo list manager
-  licenses:
-    - spdx:MIT
-- repo: nix_stable_24_05
-  srcname: taskwarrior
-  visiblename: taskwarrior
-  version: 2.6.2
-  origversion: null
-  status: legacy
-  summary: Highly flexible command-line tool to manage TODO lists
-  maintainers:
-    - marco-oweber@gmx.de
-    - oxalicc@pm.me
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: taskwarrior3
   visiblename: taskwarrior
@@ -1881,6 +1826,18 @@
   licenses:
     - MIT
 - repo: nix_stable_25_05
+  srcname: taskwarrior2
+  visiblename: taskwarrior
+  version: 2.6.2
+  origversion: null
+  status: legacy
+  summary: Highly flexible command-line tool to manage TODO lists
+  maintainers:
+    - marco-oweber@gmx.de
+    - oxalicc@pm.me
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
   srcname: taskwarrior3
   visiblename: taskwarrior
   version: 3.4.1
@@ -1905,6 +1862,21 @@
   maintainers:
     - marco-oweber@gmx.de
     - oxalicc@pm.me
+    - adrian@sadlocha.eu
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: taskwarrior3
+  visiblename: taskwarrior
+  version: 3.4.2
+  origversion: null
+  status: outdated
+  summary: Highly flexible command-line tool to manage TODO lists
+  maintainers:
+    - marco-oweber@gmx.de
+    - oxalicc@pm.me
+    - mlaradji@pm.me
+    - me@doronbehar.com
     - adrian@sadlocha.eu
   licenses:
     - MIT
@@ -2062,6 +2034,18 @@
   visiblename: taskwarrior
   version: 2.6.2
   origversion: 2.6.2-bp155.1.9
+  status: outdated
+  summary: Command-line todo list manager
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Office/Organizers
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: taskwarrior
+  visiblename: taskwarrior
+  version: 2.6.2
+  origversion: 2.6.2-bp156.2.10
   status: outdated
   summary: Command-line todo list manager
   licenses:
@@ -2302,6 +2286,22 @@
     - fallback-mnt-ravenports@repology
   categories:
     - rust
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: task
+  binnames:
+    - task
+  visiblename: task
+  version: 2.5.1
+  origversion: 2.5.1-3
+  status: outdated
+  summary: A command-line to do list manager
+  maintainers:
+    - alexander@mezon.ru
+  licenses:
+    - MIT
+  categories:
+    - Office
 - repo: rosa_13
   subrepo: contrib/release
   srcname: task
