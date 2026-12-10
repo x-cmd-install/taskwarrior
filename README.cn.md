@@ -48,22 +48,22 @@ x install taskwarrior
 
 ## 流行度
 
-- **Star**: 6,204 · **Fork**: 430 · **开放 issue**: 2,992 · **贡献者**: 198
+- **Star**: 6,206 · **Fork**: 431 · **开放 issue**: 2,993 · **贡献者**: 198
 
 ## 累计统计
 
-- **发布数**: 23 · **已合并 PR**: 890 · **开放 PR**: 5 · **已关闭 issue**: 2660 · **开放 issue**: 332 · **提交数**: 12097
+- **发布数**: 23 · **已合并 PR**: 890 · **开放 PR**: 5 · **已关闭 issue**: 2660 · **开放 issue**: 333 · **提交数**: 12097
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 20 | 3 | 3 | 5 | 27 |
-| last60d | 2026-10-10 | 1 | 34 | 4 | 4 | 7 | 40 |
-| 90d | 2026-09-10 | 1 | 42 | 4 | 7 | 8 | 52 |
-| last180d | 2026-06-12 | 2 | 83 | 4 | 22 | 13 | 99 |
-| 360d | 2025-12-14 | 2 | 142 | 5 | 48 | 20 | 164 |
-| last720d | 2024-12-19 | 6 | 276 | 5 | 126 | 46 | 296 |
+| 30d | 2026-11-10 | 1 | 20 | 3 | 2 | 6 | 27 |
+| last60d | 2026-10-11 | 1 | 34 | 4 | 4 | 8 | 40 |
+| 90d | 2026-09-11 | 1 | 42 | 4 | 7 | 9 | 52 |
+| last180d | 2026-06-13 | 2 | 82 | 4 | 22 | 14 | 99 |
+| 360d | 2025-12-15 | 2 | 141 | 5 | 48 | 21 | 164 |
+| last720d | 2024-12-20 | 5 | 275 | 5 | 126 | 47 | 295 |
 
 ## Release 资产
 
@@ -82,11 +82,11 @@ x install taskwarrior
 | Debian 13 | `2.6.2` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
 | Arch | `3.6.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `3.6.0` | ✅ latest |
 | Fedora rawhide | `3.4.2` | ⚠️ outdated |
 | Nix unstable | `2.6.2` | 🪦 legacy |
 | Void | `3.5.0` | ⚠️ outdated |
-| Alpine edge | `2.6.2` | 🪦 legacy |
+| Alpine edge | `3.6.0` | ✅ latest |
 | openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## 改进这些数据
@@ -98,4 +98,4 @@ taskwarrior 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T09:09:52Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T12:37:11Z._
