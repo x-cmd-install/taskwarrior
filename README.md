@@ -58,36 +58,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 20 | 3 | 2 | 6 | 27 |
-| last60d | 2026-10-11 | 1 | 34 | 4 | 4 | 8 | 40 |
-| 90d | 2026-09-11 | 1 | 42 | 4 | 7 | 9 | 52 |
-| last180d | 2026-06-13 | 2 | 82 | 4 | 22 | 14 | 99 |
-| 360d | 2025-12-15 | 2 | 141 | 5 | 48 | 21 | 164 |
-| last720d | 2024-12-20 | 5 | 275 | 5 | 126 | 47 | 295 |
+| 30d | 2026-11-11 | 1 | 19 | 3 | 2 | 6 | 27 |
+| last60d | 2026-10-12 | 1 | 32 | 4 | 4 | 8 | 40 |
+| 90d | 2026-09-12 | 1 | 42 | 4 | 7 | 9 | 52 |
+| last180d | 2026-06-14 | 2 | 82 | 4 | 22 | 14 | 99 |
+| 360d | 2025-12-16 | 2 | 141 | 5 | 48 | 21 | 164 |
+| last720d | 2024-12-21 | 5 | 275 | 5 | 126 | 47 | 294 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [task-3.6.0.tar.gz](https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v3.6.0/task-3.6.0.tar.gz) | 959.2 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **198** distros on [repology.org](https://repology.org/project/taskwarrior). **26** are ✅ on the latest upstream release, **120** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.0` | ⚠️ outdated |
-| Debian 14 | `3.5.0` | ⚠️ outdated |
-| Debian 13 | `2.6.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
-| Arch | `3.6.0` | ✅ latest |
-| Homebrew | `3.6.0` | ✅ latest |
-| Fedora rawhide | `3.4.2` | ⚠️ outdated |
-| Nix unstable | `2.6.2` | 🪦 legacy |
-| Void | `3.5.0` | ⚠️ outdated |
-| Alpine edge | `3.6.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -98,4 +80,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T12:37:10Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:18:03Z._
