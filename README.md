@@ -14,14 +14,14 @@ x install taskwarrior
 
 ## Code insight
 
-Total: **47,983** lines of code across **402** files in the top 5 languages.
+Total: **48,021** lines of code across **402** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 24,285 | 7,989 | 5,386 | 145 |
+| Cpp | 24,320 | 7,989 | 5,386 | 145 |
 | Python | 14,544 | 4,404 | 4,549 | 140 |
 | Autoconf | 3,288 | 34 | 910 | 7 |
-| CHeader | 2,228 | 2,906 | 734 | 108 |
+| CHeader | 2,230 | 2,906 | 734 | 108 |
 | Rust | 1,527 | 51 | 278 | 2 |
 
 ## OpenSSF Scorecard
@@ -43,33 +43,51 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.6.0` (2026-11-25)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 6,205 · **Forks**: 432 · **Open issues**: 2,993 · **Contributors**: 198
+- **Stars**: 6,205 · **Forks**: 432 · **Open issues**: 2,994 · **Contributors**: 199
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 890 · **Open PRs**: 6 · **Closed issues**: 2660 · **Open issues**: 333 · **Commits**: 12097
+- **Releases**: 23 · **Merged PRs**: 892 · **Open PRs**: 6 · **Closed issues**: 2660 · **Open issues**: 334 · **Commits**: 12100
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 17 | 4 | 2 | 6 | 18 |
-| last60d | 2026-10-14 | 1 | 30 | 5 | 4 | 8 | 36 |
-| 90d | 2026-09-14 | 1 | 41 | 5 | 7 | 9 | 50 |
-| last180d | 2026-06-16 | 2 | 81 | 5 | 21 | 14 | 98 |
-| 360d | 2025-12-18 | 2 | 141 | 6 | 48 | 21 | 162 |
-| last720d | 2024-12-23 | 5 | 274 | 6 | 126 | 47 | 294 |
+| 30d | 2026-11-14 | 1 | 18 | 4 | 1 | 7 | 21 |
+| last60d | 2026-10-15 | 1 | 32 | 5 | 4 | 9 | 39 |
+| 90d | 2026-09-15 | 1 | 42 | 5 | 7 | 10 | 53 |
+| last180d | 2026-06-17 | 2 | 83 | 5 | 20 | 15 | 101 |
+| 360d | 2025-12-19 | 2 | 143 | 6 | 48 | 22 | 165 |
+| last720d | 2024-12-24 | 5 | 276 | 6 | 126 | 48 | 296 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [task-3.6.0.tar.gz](https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v3.6.0/task-3.6.0.tar.gz) | 959.2 KiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **198** distros on [repology.org](https://repology.org/project/taskwarrior). **26** are ✅ on the latest upstream release, **120** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.5.0` | ⚠️ outdated |
+| Debian 14 | `3.5.0` | ⚠️ outdated |
+| Debian 13 | `2.6.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
+| Arch | `3.6.0` | ✅ latest |
+| Homebrew | `3.6.0` | ✅ latest |
+| Fedora rawhide | `3.4.2` | ⚠️ outdated |
+| Nix unstable | `2.6.2` | 🪦 legacy |
+| Void | `3.5.0` | ⚠️ outdated |
+| Alpine edge | `2.6.2` | 🪦 legacy |
+| openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -80,4 +98,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:18:24Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:02:05Z._
