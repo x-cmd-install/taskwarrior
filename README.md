@@ -48,46 +48,28 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,206 · **Forks**: 432 · **Open issues**: 2,996 · **Contributors**: 199
+- **Stars**: 6,208 · **Forks**: 434 · **Open issues**: 2,996 · **Contributors**: 199
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 893 · **Open PRs**: 5 · **Closed issues**: 2661 · **Open issues**: 335 · **Commits**: 12101
+- **Releases**: 23 · **Merged PRs**: 893 · **Open PRs**: 6 · **Closed issues**: 2661 · **Open issues**: 335 · **Commits**: 12101
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 18 | 3 | 2 | 8 | 22 |
-| last60d | 2026-10-16 | 1 | 33 | 4 | 5 | 10 | 40 |
-| 90d | 2026-09-16 | 1 | 43 | 4 | 8 | 10 | 54 |
-| last180d | 2026-06-18 | 2 | 84 | 4 | 21 | 16 | 102 |
-| 360d | 2025-12-20 | 2 | 144 | 5 | 49 | 23 | 166 |
-| last720d | 2024-12-25 | 5 | 277 | 5 | 127 | 49 | 297 |
+| 30d | 2026-11-16 | 1 | 17 | 4 | 2 | 8 | 22 |
+| last60d | 2026-10-17 | 1 | 33 | 5 | 5 | 10 | 40 |
+| 90d | 2026-09-17 | 1 | 43 | 5 | 8 | 10 | 54 |
+| last180d | 2026-06-19 | 2 | 84 | 5 | 21 | 16 | 102 |
+| 360d | 2025-12-21 | 2 | 144 | 6 | 49 | 23 | 166 |
+| last720d | 2024-12-26 | 5 | 277 | 6 | 126 | 49 | 297 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [task-3.6.0.tar.gz](https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v3.6.0/task-3.6.0.tar.gz) | 959.2 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **198** distros on [repology.org](https://repology.org/project/taskwarrior). **26** are ✅ on the latest upstream release, **120** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.0` | ⚠️ outdated |
-| Debian 14 | `3.5.0` | ⚠️ outdated |
-| Debian 13 | `2.6.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
-| Arch | `3.6.0` | ✅ latest |
-| Homebrew | `3.6.0` | ✅ latest |
-| Fedora rawhide | `3.4.2` | ⚠️ outdated |
-| Nix unstable | `2.6.2` | 🪦 legacy |
-| Void | `3.5.0` | ⚠️ outdated |
-| Alpine edge | `2.6.2` | 🪦 legacy |
-| openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -98,4 +80,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T18:03:18Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T10:54:54Z._
