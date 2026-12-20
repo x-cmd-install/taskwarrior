@@ -14,11 +14,11 @@ x install taskwarrior
 
 ## Code insight
 
-Total: **48,021** lines of code across **402** files in the top 5 languages.
+Total: **48,027** lines of code across **402** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 24,320 | 7,989 | 5,386 | 145 |
+| Cpp | 24,326 | 7,990 | 5,386 | 145 |
 | Python | 14,544 | 4,404 | 4,549 | 140 |
 | Autoconf | 3,288 | 34 | 910 | 7 |
 | CHeader | 2,230 | 2,906 | 734 | 108 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.6.0` (2026-11-25)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 6,211 · **Forks**: 434 · **Open issues**: 2,997 · **Contributors**: 200
+- **Stars**: 6,214 · **Forks**: 435 · **Open issues**: 2,997 · **Contributors**: 200
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 894 · **Open PRs**: 5 · **Closed issues**: 2661 · **Open issues**: 336 · **Commits**: 12102
+- **Releases**: 23 · **Merged PRs**: 895 · **Open PRs**: 4 · **Closed issues**: 2662 · **Open issues**: 335 · **Commits**: 12103
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 17 | 3 | 2 | 9 | 23 |
-| last60d | 2026-10-20 | 1 | 31 | 4 | 5 | 11 | 41 |
-| 90d | 2026-09-20 | 1 | 44 | 4 | 8 | 11 | 55 |
-| last180d | 2026-06-22 | 2 | 84 | 4 | 21 | 17 | 103 |
-| 360d | 2025-12-24 | 2 | 144 | 5 | 49 | 24 | 167 |
-| last720d | 2024-12-29 | 5 | 278 | 5 | 126 | 49 | 298 |
+| 30d | 2026-11-20 | 1 | 18 | 2 | 3 | 8 | 16 |
+| last60d | 2026-10-21 | 1 | 32 | 3 | 6 | 10 | 40 |
+| 90d | 2026-09-21 | 1 | 44 | 3 | 9 | 10 | 50 |
+| last180d | 2026-06-23 | 2 | 85 | 3 | 20 | 15 | 103 |
+| 360d | 2025-12-25 | 2 | 145 | 4 | 50 | 23 | 167 |
+| last720d | 2024-12-30 | 5 | 279 | 4 | 126 | 48 | 299 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T03:36:56Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T03:18:31Z._
