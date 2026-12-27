@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,222 · **Forks**: 440 · **Open issues**: 2,999 · **Contributors**: 200
+- **Stars**: 6,223 · **Forks**: 440 · **Open issues**: 2,999 · **Contributors**: 200
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 896 · **Open PRs**: 9 · **Closed issues**: 2662 · **Open issues**: 337 · **Commits**: 12104
+- **Releases**: 23 · **Merged PRs**: 896 · **Open PRs**: 11 · **Closed issues**: 2662 · **Open issues**: 337 · **Commits**: 12104
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 12 | 6 | 1 | 7 | 17 |
-| last60d | 2026-10-27 | 1 | 31 | 7 | 6 | 12 | 41 |
-| 90d | 2026-09-27 | 1 | 42 | 8 | 7 | 12 | 51 |
-| last180d | 2026-06-29 | 2 | 85 | 8 | 19 | 16 | 104 |
-| 360d | 2025-12-31 | 2 | 145 | 8 | 50 | 24 | 168 |
-| last720d | 2025-01-05 | 5 | 277 | 9 | 124 | 50 | 297 |
+| 30d | 2026-11-27 | 0 | 12 | 8 | 1 | 7 | 10 |
+| last60d | 2026-10-28 | 1 | 31 | 9 | 6 | 12 | 39 |
+| 90d | 2026-09-28 | 1 | 42 | 10 | 7 | 12 | 51 |
+| last180d | 2026-06-30 | 2 | 85 | 10 | 18 | 16 | 102 |
+| 360d | 2026-01-01 | 2 | 145 | 10 | 50 | 24 | 164 |
+| last720d | 2025-01-06 | 5 | 275 | 11 | 123 | 50 | 297 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T04:15:40Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T03:55:38Z._
