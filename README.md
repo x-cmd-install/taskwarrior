@@ -14,14 +14,14 @@ x install taskwarrior
 
 ## Code insight
 
-Total: **48,203** lines of code across **402** files in the top 5 languages.
+Total: **48,587** lines of code across **403** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 24,331 | 7,994 | 5,387 | 145 |
-| Python | 14,702 | 4,406 | 4,577 | 140 |
-| Autoconf | 3,288 | 34 | 910 | 7 |
-| CHeader | 2,230 | 2,906 | 734 | 108 |
+| Cpp | 24,460 | 8,023 | 5,410 | 145 |
+| Python | 14,940 | 4,437 | 4,619 | 141 |
+| Autoconf | 3,290 | 34 | 911 | 7 |
+| CHeader | 2,241 | 2,907 | 735 | 108 |
 | Rust | 1,527 | 51 | 278 | 2 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.6.0` (2026-11-25)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 6,223 · **Forks**: 442 · **Open issues**: 2,999 · **Contributors**: 205
+- **Stars**: 6,224 · **Forks**: 443 · **Open issues**: 3,000 · **Contributors**: 206
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 902 · **Open PRs**: 9 · **Closed issues**: 2666 · **Open issues**: 333 · **Commits**: 12112
+- **Releases**: 23 · **Merged PRs**: 905 · **Open PRs**: 8 · **Closed issues**: 2668 · **Open issues**: 332 · **Commits**: 12117
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 14 | 6 | 2 | 6 | 16 |
-| last60d | 2026-10-31 | 1 | 37 | 7 | 6 | 10 | 45 |
-| 90d | 2026-10-01 | 1 | 48 | 8 | 7 | 11 | 57 |
-| last180d | 2026-07-03 | 2 | 91 | 8 | 19 | 15 | 108 |
-| 360d | 2026-01-04 | 2 | 151 | 8 | 50 | 22 | 170 |
-| last720d | 2025-01-09 | 5 | 280 | 9 | 124 | 48 | 303 |
+| 30d | 2026-12-01 | 0 | 17 | 5 | 4 | 5 | 24 |
+| last60d | 2026-11-01 | 1 | 40 | 6 | 8 | 9 | 53 |
+| 90d | 2026-10-02 | 1 | 51 | 7 | 9 | 10 | 65 |
+| last180d | 2026-07-04 | 2 | 94 | 7 | 21 | 14 | 116 |
+| 360d | 2026-01-05 | 2 | 153 | 7 | 51 | 21 | 178 |
+| last720d | 2025-01-10 | 5 | 283 | 8 | 126 | 47 | 308 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:40:09Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:45:49Z._
