@@ -43,33 +43,51 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.6.0` (2026-11-25)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 6,224 · **Forks**: 443 · **Open issues**: 3,000 · **Contributors**: 206
+- **Stars**: 6,225 · **Forks**: 444 · **Open issues**: 3,000 · **Contributors**: 206
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 905 · **Open PRs**: 8 · **Closed issues**: 2668 · **Open issues**: 332 · **Commits**: 12117
+- **Releases**: 23 · **Merged PRs**: 905 · **Open PRs**: 9 · **Closed issues**: 2668 · **Open issues**: 332 · **Commits**: 12119
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 17 | 5 | 4 | 5 | 24 |
-| last60d | 2026-11-01 | 1 | 40 | 6 | 8 | 9 | 53 |
-| 90d | 2026-10-02 | 1 | 51 | 7 | 9 | 10 | 65 |
-| last180d | 2026-07-04 | 2 | 94 | 7 | 21 | 14 | 116 |
-| 360d | 2026-01-05 | 2 | 153 | 7 | 51 | 21 | 178 |
-| last720d | 2025-01-10 | 5 | 283 | 8 | 126 | 47 | 308 |
+| 30d | 2026-12-02 | 0 | 17 | 6 | 4 | 5 | 26 |
+| last60d | 2026-11-02 | 1 | 38 | 7 | 8 | 9 | 55 |
+| 90d | 2026-10-03 | 1 | 51 | 8 | 9 | 10 | 67 |
+| last180d | 2026-07-05 | 2 | 94 | 8 | 20 | 14 | 118 |
+| 360d | 2026-01-06 | 2 | 152 | 8 | 51 | 21 | 180 |
+| last720d | 2025-01-11 | 5 | 281 | 9 | 126 | 47 | 310 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [task-3.6.0.tar.gz](https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v3.6.0/task-3.6.0.tar.gz) | 959.2 KiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **203** distros on [repology.org](https://repology.org/project/taskwarrior). **33** are ✅ on the latest upstream release, **116** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.5.0` | 🪦 legacy |
+| Debian 14 | `3.5.0` | ⚠️ outdated |
+| Debian 13 | `2.6.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
+| Arch | `3.6.0` | ✅ latest |
+| Homebrew | `3.6.0` | ✅ latest |
+| Fedora rawhide | `3.4.2` | ⚠️ outdated |
+| Nix unstable | `2.6.2` | 🪦 legacy |
+| Void | `3.5.0` | ⚠️ outdated |
+| Alpine edge | `2.6.2` | 🪦 legacy |
+| openSUSE Tumbleweed | `3.4.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -80,4 +98,4 @@ Install metadata for taskwarrior lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T04:45:49Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T05:00:18Z._
